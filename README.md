@@ -228,4 +228,3 @@ MIT License — see [LICENSE](LICENSE)
 
 - Selzy API Docs: https://selzy.com/en/support/api/
 - Selzy Registration: https://selzy.com/en/registration/
-- GitHub: https://github.com/andre/selzy-skill-openclaw
